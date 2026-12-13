@@ -1,0 +1,7 @@
+data/*.tmp
+__pycache__/
+google_key.txt
+uploads/
+
+serviceAccountKey.json
+*serviceAccount*.json
